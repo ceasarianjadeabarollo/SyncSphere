@@ -2,22 +2,22 @@
   "version": "2.0.2",
   "buildNumber": 3,
   "title": "Scheduly Update Available",
-  "downloadUrl": "https://drive.google.com/file/d/1toAf_SfQZZ2N8CQ2Cz36Os3iAGZcxa_1/view?usp=drive_link",
-  "whatsNew": [
-    "New calendar UI with expanded bottom grid view.",
-    "Select date, whole day, this day scheduling options.", 
-    "New background emoji pattern.",
-    "Calendar widget.",
-    "Sync your Schedule to your ID using NFC.",
-    "Change log and Fixed."
+  "downloadUrl": "https://github.com/ceasarianjadeabarollo/SyncSphere/releases/download/v2.2.0/Scheduly v2.2.0.apk",
+"whatsNew": [
+    "Improved UI for a smoother user experience.",
+    "Refreshed design for the Schedule view.",
+    "Added notification emojis and custom ringtones.",
+    "Redesigned home widget and Calendar home screen widget.",
+    "Added new widgets for your phone's home screen.",
+    "Overall app performance optimizations."
   ],
   "bugFixes": [
-    "Fixed offline startup todo persistence",
-    "Fixed tablet responsiveness across screens",
-    "Fixed To-Do home screen not working in offline mode",
-    "Google Sign-In only to avoid login issues on Huawei devices"
+    "Fixed schedule timeline not accurately matching the set time.",
+    "Fixed NFC tapping not appearing on certain devices (such as the Poco C75).",
+    "Resolved general app performance and optimization issues.",
+    "Fixed phone home screen widgets failing to sync with the app.",
+    "Fixed responsiveness issues on the Calendar home screen widget."
   ]
 }
-
 
 
