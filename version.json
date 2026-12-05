@@ -1,23 +1,20 @@
 {
-  "version": "2.2.2",
-  "buildNumber": 6,
+  "version": "3.0.0",
+  "buildNumber": 8,
   "title": "Scheduly Update Available",
-  "downloadUrl": "https://github.com/ceasarianjadeabarollo/SyncSphere/releases/download/v2.2.2/Scheduly-v2.2.2.apk",
-"whatsNew": [
-    "Improved UI for a smoother user experience.",
-    "Refreshed design for the Schedule view.",
-    "Added notification emojis and custom ringtones.",
-    "Redesigned home widget and Calendar home screen widget.",
-    "Added new widgets for your phone's home screen.",
-    "Overall app performance optimizations."
+  "downloadUrl": "https://github.com/ceasarianjadeabarollo/SyncSphere/releases/download/v3.0.0/Scheduly-v3.0.0.apk",
+  "whatsNew": [
+    "Improved UI for a better user experience.",
+    "Refreshed app look and feel.",
+    "Added iOS-style emojis for a more premium feel.",
+    "Added a new Request Feature tab.",
+    "Added customizable app icons.",
+    "Added online and offline status indicators.",
+    "Updated the app logo and icon.",
+    "General app performance optimizations."
   ],
   "bugFixes": [
-    "Fixed schedule timeline not accurately matching the set time.",
-    "Fixed NFC tapping not appearing on certain devices (such as the Poco C75).",
-    "Resolved general app performance and optimization issues.",
-    "Fixed phone home screen widgets failing to sync with the app.",
-    "Fixed responsiveness issues on the Calendar home screen widget."
+    "Fixed minor bugs and stability issues.",
+    "Resolved issues causing the app to freeze or stop responding."
   ]
 }
-
-
