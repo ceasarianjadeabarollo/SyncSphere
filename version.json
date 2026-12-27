@@ -1,22 +1,10 @@
 {
-  "version": "3.2.1",
-  "buildNumber": 9,
-  "title": "Christmas upadate!",
-  "downloadUrl": "https://github.com/ceasarianjadeabarollo/SyncSphere/releases/download/v3.2.1/Scheduly-v3.2.1.apk",
-  "whatsNew": [
-    "Improved UI with a refreshed look and feel.",
-    "Added a searchable iOS Emoji library for tasks, folders, and background patterns.",
-    "Added customizable app icons and updated the official Scheduly logo.",
-    "Added customizable Student ID card and themes including Christmas and Dark mode.",
-    "Added online and offline status indicators.",
-    "Added the Community Request Feature tab with live replies and emoji reactions.",
-    "Added Scheduly Share (local Wi-Fi .json transfer), NFC sharing, and Google Calendar integration.",
-    "Added advance class prep alarms, custom ringtones, and class-start vibration alerts.",
-    "Added iOS-style lockscreen notifications, in-app Notification Center, and home screen widgets.",
-    "Added background app updates with resume support.",
-    "General app performance optimizations."
-  ],
+  "version": "4.0.0",
+  "buildNumber": 10,
+  "title": "Scheduly Update",
+  "downloadUrl": "https://github.com/ceasarianjadeabarollo/SyncSphere/releases/download/v4.0.0/Scheduly-v4.0.0.apk",
   "bugFixes": [
+    "Fixed To-Do items failing to synchronize across devices and sessions.",
     "Fixed minor bugs and overall stability issues.",
     "Resolved issues causing the app to freeze or stop responding.",
     "Improved reliability for offline-first local storage and background tasks."
